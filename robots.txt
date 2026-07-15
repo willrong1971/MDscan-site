@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://willrong1971.github.io/MDscan-site/sitemap.xml
